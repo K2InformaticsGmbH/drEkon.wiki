@@ -6,11 +6,21 @@
 * Sequences of Statements
 * Conditions (if then else)
 * Case statements (switch)
+* Silhouette pattern
+* ..more to come..
 
 This is a plan. Only the most basic elements are implemented as yet. Contributions are welcome.
 
 # Links
-Here are a few links to introduce to DRAKON concepts which might be used in this project.
+Here are a few links to introduce to current DRAKON concepts (corresponding to full online version of the editor) which might be used in this project.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
-* [A clean implementation based on AlphaZero](https://github.com/suragnair/alpha-zero-general)
+* [DRAKON how-to](https://drakonhub.com/how-to-flowchart)
+* [DRAKON examples](https://drakonhub.com/drakon-examples)
+* [DRAKON language reference](https://drakonhub.com/drakon-reference)
+
+The following links correspond to older (open source) versions of the DRAKON tools and Erlang compilation:
+
+* [DRAKON editor Github](https://github.com/stepan-mitkin/drakon_editor)
+* [DRAKON and Erlang, Presentation Stepan Mitkin](https://www.youtube.com/watch?v=yZLedcnFA94)
+* [DRAKON Editor 1.22 .drn file format](http://drakon-editor.sourceforge.net/file_format.html)
