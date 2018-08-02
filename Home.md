@@ -1,7 +1,7 @@
 ## drEkon
 **drEkon** is a piece of code (in a very early stage) which should compile JSON output of the [DRAKON Visual Designer](https://drakonhub.com) into [Erlang](https://de.wikipedia.org/wiki/Erlang_(Programmiersprache)). The source code is hosted on [GitHub](https://github.com/K2informaticsGmbH/drEkon).
 
-# drEkon features
+# drEkon features (work in progress)
 * Hello World
 * Sequences of Statements
 * Conditions (if then else)
@@ -19,7 +19,7 @@ Please comment / review the usefulness of these links and feel free to suggest m
 * [DRAKON examples](https://drakonhub.com/drakon-examples)
 * [DRAKON language reference](https://drakonhub.com/drakon-reference)
 
-The following links correspond to older (open source) versions of the DRAKON tools and Erlang compilation:
+The following links correspond to older, less feature-rich but open source versions of the DRAKON tools and Erlang compilation:
 
 * [DRAKON editor Github](https://github.com/stepan-mitkin/drakon_editor)
 * [DRAKON and Erlang, Presentation Stepan Mitkin](https://www.youtube.com/watch?v=yZLedcnFA94)
