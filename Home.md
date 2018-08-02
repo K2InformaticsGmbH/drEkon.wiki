@@ -2,12 +2,12 @@
 **drEkon** is a piece of code (in a very early stage) which should compile JSON output of the [DRAKON Visual Designer](https://drakonhub.com) into [Erlang](https://de.wikipedia.org/wiki/Erlang_(Programmiersprache)). The source code is hosted on [GitHub](https://github.com/K2informaticsGmbH/drEkon).
 
 # drEkon features (work in progress)
-* Hello World
-* Sequences of Statements
+* Hello World (Sequence of Actions)
+* Arbitrary Sequences of Actions
 * Conditions (if then else)
-* Case statements (switch)
+* Choices (Case/switch statements)
 * Silhouette pattern
-* ..more to come..
+* ..more..
 
 This is a plan. Only the most basic elements are implemented as yet. Contributions are welcome.
 
