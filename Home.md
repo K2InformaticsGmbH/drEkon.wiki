@@ -21,6 +21,8 @@ Please comment / review the usefulness of these links and feel free to suggest m
 
 The following links correspond to older, less feature-rich but open source versions of the DRAKON tools and Erlang compilation:
 
+* [DRAKON The Human Revolution in Understanding Programs](http://drakon-editor.sourceforge.net/DRAKON.pdf)
+* [DRAKON Tutorial](http://drakon-editor.sourceforge.net/language.html)
 * [DRAKON editor Github](https://github.com/stepan-mitkin/drakon_editor)
 * [DRAKON and Erlang, Presentation Stepan Mitkin](https://www.youtube.com/watch?v=yZLedcnFA94)
 * [DRAKON Editor 1.22 .drn file format](http://drakon-editor.sourceforge.net/file_format.html)
